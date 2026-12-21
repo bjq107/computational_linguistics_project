@@ -1,0 +1,27 @@
+{
+  "transformers_version": "4.57.3",
+  "commit": "47b0e478f324b54f177ea7998a0791870fdd0324",
+  "temporary_reference_directory": "/tmp/cl-transformers-v4.57.3",
+  "files": {
+    "modeling_qwen3.py": {
+      "bytes": 23069,
+      "sha256": "d96eeea4c000abaa70a7c0277437d0843b5b2d005ab233e0ffcaf860a357f1aa"
+    },
+    "configuration_qwen3.py": {
+      "bytes": 11810,
+      "sha256": "27863e9718fdbc899f2d0e567621e4d3d36d8dc500c1d54b49dba4242d08d2bd"
+    },
+    "modeling_rope_utils.py": {
+      "bytes": 43192,
+      "sha256": "55cc0c8cb76f592ab178b4662adcbdf4ad5012bb0b4249c0a96603141f18e9ac"
+    },
+    "loss_utils.py": {
+      "bytes": 7046,
+      "sha256": "fa65f18b3167f45989d7a8ba86432a41d322338f9789cc89b08d5d7f20f110b7"
+    },
+    "run_clm.py": {
+      "bytes": 31159,
+      "sha256": "bd32b41626006832c9eb069f9db7d617bd15feba055990eaeda5d7111787b108"
+    }
+  }
+}

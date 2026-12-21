@@ -1,0 +1,8 @@
+# PyTorch CUDA wheel must match the server driver; see README for CUDA 12.6 setup.
+torch>=2.5
+numpy>=1.26
+sentencepiece==0.2.1
+protobuf==6.33.2
+PyYAML>=6.0
+matplotlib>=3.8
+pytest==8.4.2

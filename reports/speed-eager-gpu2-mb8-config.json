@@ -1,0 +1,64 @@
+{
+  "run_kind": "benchmark",
+  "output_dir": "outputs/speed-eager-gpu2-mb8",
+  "seed": 42,
+  "model": {
+    "vocab_size": 24000,
+    "hidden_size": 640,
+    "intermediate_size": 2688,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 10,
+    "head_dim": 64,
+    "max_position_embeddings": 1024,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 1000000.0,
+    "initializer_range": 0.02,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "pad_token_id": 3
+  },
+  "data": {
+    "root": "data/zh-baseline-5b-data",
+    "tokenizer_model": "data/zh-baseline-5b-data/tokenizer/tokenizer.model",
+    "dev_root": "data/zh-baseline-5b-data"
+  },
+  "training": {
+    "train_tokens": 5000000000,
+    "schedule_tokens": 5000000000,
+    "global_batch_size": 64,
+    "micro_batch_size": 8,
+    "max_steps": 120,
+    "precision": "auto",
+    "peak_lr": 0.001,
+    "min_lr": 0.0001,
+    "warmup_fraction": 0.01,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "fused_adamw": true,
+    "cpu_threads": 4,
+    "log_every": 10,
+    "compile_mode": "none"
+  },
+  "validation": {
+    "enabled": false,
+    "protocol_confirmed": true,
+    "every_steps": 2000,
+    "batch_size": 2,
+    "max_documents": null
+  },
+  "checkpoint": {
+    "every_steps": 2000,
+    "keep": 2
+  },
+  "benchmark": {
+    "warmup_steps": 20,
+    "measure_steps": 100
+  },
+  "config_path": "/data/users/baijiaqi/cl/configs/baseline.yaml",
+  "command": "train.py --gpu 2 --run-kind benchmark --max-steps 120 --compile-mode none --micro-batch-size 8 --output-dir outputs/speed-eager-gpu2-mb8 --no-validation"
+}

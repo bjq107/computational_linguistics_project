@@ -1,0 +1,22 @@
+# Trained locally from the course's dedicated tokenizer corpus, never dev/test.
+input: data/zh-baseline-5b-data/tokenizer/train.txt
+output_dir: outputs/tokenizer-course-v1
+reference_model: data/zh-baseline-5b-data/tokenizer/tokenizer.model
+trainer:
+  model_type: unigram
+  vocab_size: 24000
+  character_coverage: 0.9995
+  byte_fallback: true
+  unk_id: 0
+  bos_id: 1
+  eos_id: 2
+  pad_id: 3
+  normalization_rule_name: nmt_nfkc
+  add_dummy_prefix: true
+  remove_extra_whitespaces: true
+  escape_whitespaces: true
+  shuffle_input_sentence: false
+  input_sentence_size: 0
+  max_sentence_length: 16384
+  num_threads: 1
+  hard_vocab_limit: true

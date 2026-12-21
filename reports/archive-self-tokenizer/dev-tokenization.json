@@ -1,0 +1,22 @@
+{
+  "tokenizer_sha256": "d9e059026d59203f5539001c2094b1b700f3f985027cd488d2a06483e76cfc68",
+  "bos_id": 1,
+  "eos_added": false,
+  "byte_normalization": "original UTF-8, before SentencePiece normalization",
+  "files": {
+    "fineweb2_dev.json": {
+      "documents": 64,
+      "tokens": 49947,
+      "utf8_bytes": 207189,
+      "source_sha256": "8bc35c7a3e0f740e2025b9cfd6c74318d7fd7aed45722aa0e0877d8ace3042ae",
+      "sha256": "93afce0a7cadcb55e77d9e643086de17d480c654e281f823497cda48465f6018"
+    },
+    "wikipedia_dev.json": {
+      "documents": 64,
+      "tokens": 74543,
+      "utf8_bytes": 290983,
+      "source_sha256": "ab4012f6c6ad78f4f54268a188b57e67ea63d692afa27d882dfe743f0a6e4f8e",
+      "sha256": "1d052b39c5440746e1a5772f9bfd892669f4f9aa5a04ff37c37abb21168849d8"
+    }
+  }
+}

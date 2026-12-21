@@ -1,0 +1,41 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                           forward_loss         0.00%       0.000us         0.00%       0.000us       0.000us     260.668ms        46.66%     260.668ms      32.583ms             8  
+                                               aten::mm         4.11%      50.528ms         5.79%      71.137ms      40.604us     198.584ms        35.55%     198.584ms     113.347us          1752  
+                                              aten::mul         4.95%      60.920ms         7.70%      94.696ms      20.127us      91.372ms        16.36%      91.372ms      19.420us          4705  
+                                            aten::copy_         2.16%      26.595ms         4.69%      57.727ms      15.452us      75.554ms        13.52%      75.554ms      20.223us          3736  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      50.502ms         9.04%      50.502ms     252.512us           200  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us      40.265ms         7.21%      40.265ms      20.543us          1960  
+                                             aten::add_         1.25%      15.315ms         2.26%      27.774ms      15.186us      39.044ms         6.99%      39.044ms      21.347us          1829  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us      34.103ms         6.10%      34.103ms      71.049us           480  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      32.945ms         5.90%      32.945ms      27.825us          1184  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      32.027ms         5.73%      32.027ms      81.701us           392  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      28.630ms         5.12%      28.630ms      16.342us          1752  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us      28.544ms         5.11%      28.544ms      20.624us          1384  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      28.506ms         5.10%      28.506ms      19.727us          1445  
+                        aten::_flash_attention_backward         0.19%       2.313ms         0.69%       8.476ms      88.290us      25.987ms         4.65%      25.987ms     270.693us            96  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us      23.781ms         4.26%      23.781ms     247.716us            96  
+                       aten::_log_softmax_backward_data         0.01%     156.278us         0.02%     248.480us      31.060us      21.778ms         3.90%      21.778ms       2.722ms             8  
+void at::native::(anonymous namespace)::cunn_SoftMax...         0.00%       0.000us         0.00%       0.000us       0.000us      21.778ms         3.90%      21.778ms       2.722ms             8  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us      18.530ms         3.32%      18.530ms      48.255us           384  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us      17.275ms         3.09%      17.275ms     179.953us            96  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us      17.213ms         3.08%      17.213ms     179.299us            96  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us      15.904ms         2.85%      15.904ms     165.670us            96  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us      15.859ms         2.84%      15.859ms      40.457us           392  
+                                              aten::sum         1.18%      14.551ms         1.87%      22.970ms      29.299us      13.877ms         2.48%      13.877ms      17.700us           784  
+                                     aten::_log_softmax         0.01%     165.354us         0.02%     241.827us      30.228us      13.376ms         2.39%      13.376ms       1.672ms             8  
+void at::native::(anonymous namespace)::cunn_SoftMax...         0.00%       0.000us         0.00%       0.000us       0.000us      13.376ms         2.39%      13.376ms       1.672ms             8  
+                                    aten::gelu_backward         0.10%       1.218ms         0.16%       1.964ms      20.458us      12.998ms         2.33%      12.998ms     135.392us            96  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      12.998ms         2.33%      12.998ms     135.392us            96  
+         ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_tn         0.00%       0.000us         0.00%       0.000us       0.000us      11.683ms         2.09%      11.683ms       1.460ms             8  
+                                              aten::add         0.89%      10.932ms         1.30%      15.928ms      20.499us      11.497ms         2.06%      11.497ms      14.796us           777  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us      11.052ms         1.98%      11.052ms      14.391us           768  
+                         aten::_flash_attention_forward         0.12%       1.420ms         0.41%       5.058ms      52.688us      10.404ms         1.86%      10.404ms     108.375us            96  
+void pytorch_flash::flash_fwd_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us      10.404ms         1.86%      10.404ms     108.375us            96  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       8.764ms         1.57%       8.764ms      45.648us           192  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       8.248ms         1.48%       8.248ms      42.957us           192  
+                                             aten::gelu         0.11%       1.368ms         0.17%       2.059ms      21.448us       7.589ms         1.36%       7.589ms      79.053us            96  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 1.230s
+Self CUDA time total: 558.655ms

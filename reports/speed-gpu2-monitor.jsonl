@@ -1,0 +1,123 @@
+{"timestamp": "2026-12-20T20:49:55.579867+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.43 W, 29", "processes": ""}
+{"timestamp": "2026-12-20T20:50:00.635215+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.13 W, 29", "processes": ""}
+{"timestamp": "2026-12-20T20:50:05.691765+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 756 MiB, 0 %, 2520 MHz, 57.72 W, 30", "processes": "2753029, .venv/bin/python, 746 MiB"}
+{"timestamp": "2026-12-20T20:50:10.748393+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 95 %, 2670 MHz, 359.61 W, 48", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:15.808203+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2655 MHz, 360.88 W, 51", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:20.869642+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2655 MHz, 363.32 W, 54", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:25.936867+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 94 %, 2655 MHz, 356.48 W, 56", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:30.997621+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 98 %, 2655 MHz, 367.45 W, 59", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:36.062003+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 96 %, 2655 MHz, 365.65 W, 59", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:41.125272+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2655 MHz, 366.55 W, 63", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:46.192961+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 95 %, 2655 MHz, 368.65 W, 64", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:51.253968+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2655 MHz, 372.97 W, 65", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:50:56.316029+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2640 MHz, 376.03 W, 66", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:51:01.408810+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 98 %, 2640 MHz, 376.44 W, 66", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:51:06.469089+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2640 MHz, 376.65 W, 66", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:51:11.530393+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2640 MHz, 372.91 W, 67", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:51:16.589205+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 97 %, 2640 MHz, 378.40 W, 67", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:51:21.649741+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8360 MiB, 0 %, 2520 MHz, 74.08 W, 51", "processes": "2753029, .venv/bin/python, 8350 MiB"}
+{"timestamp": "2026-12-20T20:51:26.704782+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 360 MHz, 51.11 W, 47", "processes": ""}
+{"timestamp": "2026-12-20T20:51:31.763674+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 24.66 W, 45", "processes": ""}
+{"timestamp": "2026-12-20T20:51:36.820901+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 24.02 W, 44", "processes": ""}
+{"timestamp": "2026-12-20T20:51:41.876688+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 23.05 W, 42", "processes": ""}
+{"timestamp": "2026-12-20T20:51:46.932779+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.70 W, 41", "processes": ""}
+{"timestamp": "2026-12-20T20:51:51.989628+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 3 %, 2520 MHz, 59.72 W, 42", "processes": "2783450, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:51:57.046806+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 97 %, 2655 MHz, 384.06 W, 60", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:02.113977+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 96 %, 2655 MHz, 414.84 W, 63", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:07.173093+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 96 %, 2655 MHz, 414.63 W, 65", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:12.233142+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 95 %, 2640 MHz, 416.02 W, 67", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:17.299754+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 97 %, 2640 MHz, 423.43 W, 69", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:22.359307+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 97 %, 2640 MHz, 420.60 W, 70", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:27.416954+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 95 %, 2640 MHz, 421.06 W, 70", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:32.477456+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 95 %, 2640 MHz, 424.98 W, 70", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:37.539034+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 95 %, 2640 MHz, 423.65 W, 71", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:42.603754+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 0 %, 2520 MHz, 81.84 W, 53", "processes": "2783450, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:52:47.660090+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 2520 MHz, 70.54 W, 49", "processes": ""}
+{"timestamp": "2026-12-20T20:52:52.716375+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 240 MHz, 24.46 W, 46", "processes": ""}
+{"timestamp": "2026-12-20T20:52:57.774164+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.84 W, 44", "processes": ""}
+{"timestamp": "2026-12-20T20:53:02.833089+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.62 W, 43", "processes": ""}
+{"timestamp": "2026-12-20T20:53:07.893590+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.38 W, 42", "processes": ""}
+{"timestamp": "2026-12-20T20:53:12.953640+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.10 W, 41", "processes": ""}
+{"timestamp": "2026-12-20T20:53:18.013730+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.51 W, 42", "processes": "2809301, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:53:23.071559+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.65 W, 41", "processes": "2809301, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:53:28.122373+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.12 W, 41", "processes": "2809301, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:53:33.176582+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.38 W, 40", "processes": "2809301, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:53:38.232716+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 1332 MiB, 1 %, 2520 MHz, 61.17 W, 44", "processes": "2809301, .venv/bin/python, 1322 MiB"}
+{"timestamp": "2026-12-20T20:53:43.308966+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 6756 MiB, 0 %, 2520 MHz, 59.47 W, 39", "processes": "2809301, .venv/bin/python, 6746 MiB"}
+{"timestamp": "2026-12-20T20:53:48.362990+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 7546 MiB, 96 %, 2655 MHz, 108.19 W, 55", "processes": "2809301, .venv/bin/python, 7536 MiB"}
+{"timestamp": "2026-12-20T20:53:53.474508+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 98 %, 2655 MHz, 424.37 W, 61", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:53:58.534473+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 98 %, 2655 MHz, 427.11 W, 64", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:03.595393+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 97 %, 2640 MHz, 428.12 W, 66", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:08.653581+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 97 %, 2640 MHz, 429.77 W, 68", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:13.713574+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 98 %, 2640 MHz, 433.69 W, 69", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:18.772401+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 97 %, 2640 MHz, 435.51 W, 70", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:23.831481+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 98 %, 2640 MHz, 436.75 W, 71", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:28.898699+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 98 %, 2640 MHz, 438.44 W, 70", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:33.960243+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 8326 MiB, 0 %, 2520 MHz, 75.83 W, 52", "processes": "2809301, .venv/bin/python, 8316 MiB"}
+{"timestamp": "2026-12-20T20:54:39.017231+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 390 MHz, 74.91 W, 47", "processes": ""}
+{"timestamp": "2026-12-20T20:54:44.074929+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 24.09 W, 45", "processes": ""}
+{"timestamp": "2026-12-20T20:54:49.131355+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 23.57 W, 43", "processes": ""}
+{"timestamp": "2026-12-20T20:54:54.189627+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 23.33 W, 42", "processes": ""}
+{"timestamp": "2026-12-20T20:54:59.249055+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.57 W, 41", "processes": ""}
+{"timestamp": "2026-12-20T20:55:04.307017+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 756 MiB, 0 %, 2520 MHz, 52.39 W, 41", "processes": "2841572, .venv/bin/python, 746 MiB"}
+{"timestamp": "2026-12-20T20:55:09.363294+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.24 W, 41", "processes": "2841572, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:55:14.416151+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.16 W, 40", "processes": "2841572, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:55:19.474782+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.15 W, 40", "processes": "2841572, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:55:24.527694+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 59.26 W, 40", "processes": "2841572, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:55:29.584203+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 12438 MiB, 0 %, 2520 MHz, 65.81 W, 40", "processes": "2841572, .venv/bin/python, 12428 MiB"}
+{"timestamp": "2026-12-20T20:55:34.635640+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 12438 MiB, 0 %, 2520 MHz, 59.31 W, 39", "processes": "2841572, .venv/bin/python, 12428 MiB"}
+{"timestamp": "2026-12-20T20:55:39.686378+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 97 %, 2655 MHz, 428.60 W, 60", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:55:44.749757+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 98 %, 2640 MHz, 431.97 W, 62", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:55:49.809149+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 98 %, 2640 MHz, 434.23 W, 66", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:55:54.872449+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 97 %, 2625 MHz, 432.84 W, 67", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:55:59.932679+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 97 %, 2640 MHz, 437.42 W, 69", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:56:04.992135+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 99 %, 2640 MHz, 440.59 W, 70", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:56:10.056349+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 99 %, 2640 MHz, 440.35 W, 69", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:56:15.123755+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 97 %, 2640 MHz, 441.24 W, 71", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:56:20.183778+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 13976 MiB, 6 %, 2655 MHz, 87.01 W, 54", "processes": "2841572, .venv/bin/python, 13966 MiB"}
+{"timestamp": "2026-12-20T20:56:25.238771+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 2520 MHz, 69.94 W, 49", "processes": ""}
+{"timestamp": "2026-12-20T20:56:30.296899+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 255 MHz, 30.72 W, 46", "processes": ""}
+{"timestamp": "2026-12-20T20:56:35.356306+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 23.74 W, 44", "processes": ""}
+{"timestamp": "2026-12-20T20:56:40.412688+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.81 W, 43", "processes": ""}
+{"timestamp": "2026-12-20T20:56:45.469376+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.60 W, 42", "processes": ""}
+{"timestamp": "2026-12-20T20:56:50.519598+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.49 W, 41", "processes": ""}
+{"timestamp": "2026-12-20T20:56:55.575136+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 7610 MiB, 16 %, 2520 MHz, 61.25 W, 41", "processes": "2869146, .venv/bin/python, 7600 MiB"}
+{"timestamp": "2026-12-20T20:57:00.631397+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 7610 MiB, 0 %, 2520 MHz, 73.32 W, 41", "processes": "2869146, .venv/bin/python, 7600 MiB"}
+{"timestamp": "2026-12-20T20:57:05.693622+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 7610 MiB, 0 %, 2520 MHz, 60.04 W, 41", "processes": "2869146, .venv/bin/python, 7600 MiB"}
+{"timestamp": "2026-12-20T20:57:10.747998+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 7612 MiB, 0 %, 2520 MHz, 62.15 W, 40", "processes": "2869146, .venv/bin/python, 7602 MiB"}
+{"timestamp": "2026-12-20T20:57:15.802480+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 2670 MHz, 66.85 W, 41", "processes": ""}
+{"timestamp": "2026-12-20T20:57:20.859972+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 22.80 W, 38", "processes": ""}
+{"timestamp": "2026-12-20T20:57:25.915530+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.46 W, 37", "processes": ""}
+{"timestamp": "2026-12-20T20:57:30.972100+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.38 W, 37", "processes": ""}
+{"timestamp": "2026-12-20T20:57:36.031543+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.90 W, 36", "processes": ""}
+{"timestamp": "2026-12-20T20:57:41.089019+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.55 W, 35", "processes": ""}
+{"timestamp": "2026-12-20T20:57:46.143893+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 58.51 W, 36", "processes": "2880010, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:57:51.196241+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 89 %, 2655 MHz, 348.94 W, 52", "processes": "2880010, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:57:56.251568+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 0 %, 2520 MHz, 59.63 W, 38", "processes": "2880010, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:58:01.312132+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 285 MHz, 45.14 W, 36", "processes": ""}
+{"timestamp": "2026-12-20T20:58:06.376785+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.98 W, 35", "processes": ""}
+{"timestamp": "2026-12-20T20:58:11.432528+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.62 W, 35", "processes": ""}
+{"timestamp": "2026-12-20T20:58:16.489490+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.13 W, 34", "processes": ""}
+{"timestamp": "2026-12-20T20:58:21.546877+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.53 W, 34", "processes": ""}
+{"timestamp": "2026-12-20T20:58:26.605983+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 756 MiB, 0 %, 2520 MHz, 57.51 W, 35", "processes": "2889103, .venv/bin/python, 746 MiB"}
+{"timestamp": "2026-12-20T20:58:31.664275+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5024 MiB, 8 %, 2520 MHz, 75.65 W, 46", "processes": "2889103, .venv/bin/python, 5014 MiB"}
+{"timestamp": "2026-12-20T20:58:36.755097+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5024 MiB, 0 %, 2520 MHz, 60.78 W, 37", "processes": "2889103, .venv/bin/python, 5014 MiB"}
+{"timestamp": "2026-12-20T20:58:41.810747+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 930 MHz, 58.77 W, 36", "processes": ""}
+{"timestamp": "2026-12-20T20:58:46.872006+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.86 W, 34", "processes": ""}
+{"timestamp": "2026-12-20T20:58:51.921565+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.88 W, 34", "processes": ""}
+{"timestamp": "2026-12-20T20:58:56.978275+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.00 W, 33", "processes": ""}
+{"timestamp": "2026-12-20T20:59:02.036738+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 20.56 W, 33", "processes": ""}
+{"timestamp": "2026-12-20T20:59:07.096478+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 756 MiB, 17 %, 2520 MHz, 34.49 W, 34", "processes": "2898771, .venv/bin/python, 746 MiB"}
+{"timestamp": "2026-12-20T20:59:12.151877+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 818 MiB, 0 %, 2520 MHz, 57.74 W, 34", "processes": "2898771, .venv/bin/python, 808 MiB"}
+{"timestamp": "2026-12-20T20:59:17.207967+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 0 %, 2520 MHz, 63.55 W, 36", "processes": "2898771, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:59:22.263875+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 5056 MiB, 6 %, 2670 MHz, 66.97 W, 38", "processes": "2898771, .venv/bin/python, 5046 MiB"}
+{"timestamp": "2026-12-20T20:59:27.322491+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 34 %, 2520 MHz, 59.78 W, 37", "processes": ""}
+{"timestamp": "2026-12-20T20:59:32.378644+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 300 MHz, 22.50 W, 35", "processes": ""}
+{"timestamp": "2026-12-20T20:59:37.434632+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 19.68 W, 34", "processes": ""}
+{"timestamp": "2026-12-20T20:59:42.492869+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 19.72 W, 34", "processes": ""}
+{"timestamp": "2026-12-20T20:59:47.548390+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 19.84 W, 33", "processes": ""}
+{"timestamp": "2026-12-20T20:59:52.604928+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 19.46 W, 33", "processes": ""}
+{"timestamp": "2026-12-20T20:59:57.663209+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 2 MiB, 0 %, 210 MHz, 21.11 W, 32", "processes": ""}
+{"timestamp": "2026-12-20T21:00:02.720747+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 756 MiB, 0 %, 2520 MHz, 58.22 W, 33", "processes": "2910705, .venv/bin/python, 746 MiB"}
+{"timestamp": "2026-12-20T21:00:07.775381+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 4652 MiB, 23 %, 2520 MHz, 74.12 W, 44", "processes": "2910705, .venv/bin/python, 4642 MiB"}
+{"timestamp": "2026-12-20T21:00:12.833815+08:00", "gpu": "GPU-5fc3a6d0-b259-6dc9-eac7-e8f0f0e41aab, 4652 MiB, 4 %, 2520 MHz, 58.35 W, 35", "processes": "2910705, .venv/bin/python, 4642 MiB"}

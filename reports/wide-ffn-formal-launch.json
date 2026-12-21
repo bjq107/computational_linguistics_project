@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "launched_at": "2026-12-21T13:49:05.897501+08:00",
+  "tmux_session": "wide_ffn_formal",
+  "tmux_pane_pid": 992480,
+  "training_pid": 992483,
+  "working_directory": "/data/users/baijiaqi/cl",
+  "command": "bash scripts/train_wide_ffn.sh --gpu 6",
+  "gpu_index": 6,
+  "gpu_uuid": "GPU-82198a0c-ae57-80c1-12f8-1709b6aba410",
+  "config": "configs/wide_ffn.yaml",
+  "output_dir": "outputs/wide-ffn-compiled",
+  "console_log": "reports/wide-ffn-formal.log",
+  "initialization": "random; no --resume; no Baseline weights",
+  "train_tokens": 5000000000,
+  "micro_batch_size": 16,
+  "gradient_accumulation_steps": 4,
+  "global_batch_size": 64,
+  "precision": "bf16",
+  "compile_mode": "default",
+  "previous_attempts": [
+    {
+      "status": "stopped after another user began using GPU 4; no checkpoint, 0 formal tokens retained",
+      "training_pid": 964727,
+      "gpu_index": 4,
+      "gpu_uuid": "GPU-1ff65861-15f6-7fe8-1a25-31c52ccf3fbf",
+      "preserved_output_dir": "outputs/wide-ffn-compiled-gpu4-interrupted",
+      "preserved_console_log": "reports/wide-ffn-formal-gpu4-interrupted.log"
+    }
+  ],
+  "training_started_at": "2026-12-21T13:49:30.588385+08:00",
+  "verified_at": "2026-12-21T13:52:23.679074+08:00",
+  "latest_step": 440,
+  "consumed_tokens": 28835840,
+  "latest_train_loss": 6.102905750274658,
+  "latest_tokens_per_second": 170815.40148873779,
+  "peak_gpu_memory_bytes": 8212469760,
+  "completed_at": "2026-12-21T22:13:59.038648+08:00",
+  "final_summary": "outputs/wide-ffn-compiled/summary.json",
+  "final_checkpoint": "outputs/wide-ffn-compiled/checkpoint-00076294.pt"
+}

@@ -1,0 +1,8 @@
+{
+  "chosen_micro_batch_size": 8,
+  "chosen_accumulation_steps": 8,
+  "chosen_tokens_per_second": 110866.69878609081,
+  "estimated_5b_training_hours": 12.527557004007564,
+  "checkpoint_bytes": 1100401763,
+  "formal_training_started": false
+}

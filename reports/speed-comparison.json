@@ -1,0 +1,16 @@
+{
+  "physical_gpu": 2,
+  "comparison": "same GPU, same data, 20 warmup + 100 measured full updates each",
+  "reference_tokens_per_second": 109525.11949220358,
+  "recommended_compile_mode": "default",
+  "recommended_micro_batch_size": 16,
+  "fastest_measured_micro_batch_size": 32,
+  "fastest_measured_tokens_per_second": 188936.17114688715,
+  "recommended_accumulation_steps": 4,
+  "recommended_tokens_per_second": 185717.01774604994,
+  "throughput_speedup": 1.6956568375099559,
+  "training_time_reduction_fraction": 0.4102580322393041,
+  "estimated_5b_pure_training_hours": 7.478522462535232,
+  "peak_gpu_memory_bytes": 7692146688,
+  "formal_training_started": false
+}
