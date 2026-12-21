@@ -45,7 +45,7 @@ def document_chunks(tokenizer, text, context_length=1024):
 def evaluate_bpb(model, tokenizer, path, batch_size=2, max_documents=None):
     """FP32 scoring, TF32 disabled; right padding excluded by labels=-100.
 
-    max_documents is only for smoke tests; the result explicitly records coverage.
+    max_documents supports partial development scoring; the result records coverage.
     Explicit paths make the interface reusable by the separate final evaluator.
     """
     if batch_size < 1 or (max_documents is not None and max_documents < 1):

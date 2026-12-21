@@ -5,7 +5,7 @@ class TokenCosineScheduler:
     """LR for the update ENDING at end_tokens (first update is nonzero).
 
     Warmup duration and decay horizon always refer to the configured full 5B
-    schedule, even in --max-steps smoke/benchmark runs.
+    schedule, even in --max-steps benchmark runs.
     """
     def __init__(self, optimizer, total_tokens, peak_lr=1e-3, min_lr=1e-4, warmup_fraction=0.01):
         if total_tokens <= 0 or not 0 < warmup_fraction < 1 or not 0 <= min_lr <= peak_lr:

@@ -22,16 +22,16 @@ def validate_config(c):
     if not 0 < t["train_tokens"] <= 5_000_000_000:
         raise ValueError("Token budget must be in (0, 5B]")
     if t["schedule_tokens"] != 5_000_000_000:
-        raise ValueError("Preserve the course 5B schedule, including in short tests")
+        raise ValueError("Preserve the course 5B schedule, including abbreviated runs")
     if t["precision"] not in ("bf16", "fp16", "fp32", "auto"):
         raise ValueError("Invalid precision")
     if t.get("compile_mode", "none") not in ("none", "default"):
         raise ValueError("Invalid compile_mode")
-    if c["run_kind"] not in ("formal", "smoke", "benchmark"):
+    if c["run_kind"] not in ("formal", "benchmark"):
         raise ValueError("Invalid run_kind")
     if c["run_kind"] == "formal":
         if t["train_tokens"] != 5_000_000_000 or t["max_steps"] is not None:
-            raise ValueError("Use --run-kind smoke/benchmark for abbreviated training")
+            raise ValueError("Use --run-kind benchmark for abbreviated training")
         if c["validation"]["max_documents"] is not None:
             raise ValueError("Formal validation must use all dev documents")
     if c["model"]["max_position_embeddings"] != 1024:

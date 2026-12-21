@@ -161,12 +161,12 @@ def test_bpb_denominator_chunk_boundaries_and_padding(tmp_path):
         evaluate_bpb(model, tokenizer, path)
 
 
-def test_resume_contract_rejects_smoke_and_tokenizer_changes():
+def test_resume_contract_rejects_run_kind_tokenizer_and_compile_changes():
     c = load_config("configs/baseline.yaml")
     changed = copy.deepcopy(c)
     changed["training"]["max_steps"] = 8
     assert resume_contract(c) == resume_contract(changed)
-    changed["run_kind"] = "smoke"
+    changed["run_kind"] = "benchmark"
     assert resume_contract(c) != resume_contract(changed)
     changed = copy.deepcopy(c)
     changed["data"]["tokenizer_model"] = "different.model"

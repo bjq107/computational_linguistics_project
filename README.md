@@ -130,6 +130,6 @@ result = evaluate_bpb(model, sp, "data/zh-baseline-5b-data/eval/bpb/fineweb2_dev
 
 评分接口不自动加 BOS/EOS；传入未 padding 序列，总长度不超过 1025。前向长度不超过 1024，labels 已对齐目标、padding 为 -100。不支持 left padding 或 KV cache；基础 greedy generate 每次重算上下文。`from_checkpoint` 只应读取受信任的本地文件。
 
-## 参考与许可
+## 实现说明
 
-参考 HF Transformers v4.57.3，commit `47b0e478f324b54f177ea7998a0791870fdd0324` 的 Qwen3、RoPE、loss 与 CLM 示例源码；未加载任何预训练语言模型权重。改为课程的 MHA/GELU、独立训练循环与预对齐标签，不采用 Qwen3 的 GQA/SwiGLU。详见 `THIRD_PARTY_NOTICES.md`、`LICENSE-APACHE-2.0.txt` 与 `reports/reference-sources.json`。
+本项目用于《计算语言学》课程作业，实现时参考了 Hugging Face Transformers v4.57.3 中的 Qwen3、RoPE、损失计算与语言模型训练示例，并按作业要求使用 MHA、GELU FFN 和独立训练循环。基准模型与 Wide-FFN 变体均从随机初始化开始训练，未加载预训练语言模型权重。

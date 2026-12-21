@@ -67,7 +67,7 @@ if __name__ == '__main__':
     parser.add_argument('resumed')
     parser.add_argument('final_directory')
     parser.add_argument('--pre-interruption-step', type=int)
-    parser.add_argument('--output', default='reports/resume-verification.json')
+    parser.add_argument('--output', default='reports/checkpoint-resume-verification.json')
     args = parser.parse_args()
     result = verify(args.reference, args.resumed, args.final_directory, args.pre_interruption_step)
     Path(args.output).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')

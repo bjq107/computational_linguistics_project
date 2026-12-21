@@ -15,7 +15,7 @@ def main():
     parser.add_argument("--micro-batch-size", type=int)
     parser.add_argument("--train-tokens", type=int)
     parser.add_argument("--max-steps", type=int)
-    parser.add_argument("--run-kind", choices=("formal", "smoke", "benchmark"))
+    parser.add_argument("--run-kind", choices=("formal", "benchmark"))
     parser.add_argument("--resume", help="Path to a trusted local training checkpoint")
     parser.add_argument("--precision", choices=("auto", "bf16", "fp16", "fp32"))
     parser.add_argument("--compile-mode", choices=("none", "default"),
