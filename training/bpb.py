@@ -1,8 +1,4 @@
-"""Document BPB with explicit, recorded special-token/window policy.
-
-The package specifies raw UTF-8 normalization but does NOT prescribe BOS/EOS
-or long-document windows. This project's explicit policy was confirmed by the user.
-"""
+"""Document BPB scoring with an explicit, recorded prefix protocol."""
 import json
 import math
 from pathlib import Path
@@ -12,8 +8,9 @@ import torch
 
 
 BPB_PROTOCOL = {
-    "name": "document_bos_no_eos_nonoverlap_v1",
-    "bos_per_document": True,
+    "name": "document_prefix_no_eos_nonoverlap_v2",
+    "prefix": "bos",
+    "prefix_per_document": True,
     "score_eos": False,
     "target_stride": 1024,
     "context_across_chunks": False,
@@ -34,15 +31,24 @@ def load_tokenizer(root):
     return tokenizer
 
 
-def document_chunks(tokenizer, text, context_length=1024):
+def document_chunks(tokenizer, text, context_length=1024, prefix="bos"):
+    """Yield aligned chunks using a BOS, EOS, or no synthetic prefix."""
+    if prefix not in ("bos", "eos", "none"):
+        raise ValueError("prefix must be one of: bos, eos, none")
     targets = tokenizer.encode(text, out_type=int, add_bos=False, add_eos=False)
-    inputs = [tokenizer.bos_id()] + targets[:-1]
+    if prefix == "none":
+        if len(targets) < 2:
+            return
+        inputs, targets = targets[:-1], targets[1:]
+    else:
+        first = tokenizer.bos_id() if prefix == "bos" else tokenizer.eos_id()
+        inputs = [first] + targets[:-1]
     for start in range(0, len(targets), context_length):
         yield inputs[start:start + context_length], targets[start:start + context_length]
 
 
 @torch.inference_mode()
-def evaluate_bpb(model, tokenizer, path, batch_size=2, max_documents=None):
+def evaluate_bpb(model, tokenizer, path, batch_size=2, max_documents=None, prefix="bos"):
     """FP32 scoring, TF32 disabled; right padding excluded by labels=-100.
 
     max_documents supports partial development scoring; the result records coverage.
@@ -50,6 +56,8 @@ def evaluate_bpb(model, tokenizer, path, batch_size=2, max_documents=None):
     """
     if batch_size < 1 or (max_documents is not None and max_documents < 1):
         raise ValueError("Positive batch/document limits required")
+    if prefix not in ("bos", "eos", "none"):
+        raise ValueError("prefix must be one of: bos, eos, none")
     documents = json.loads(Path(path).read_text())
     total_documents = len(documents)
     documents = documents if max_documents is None else documents[:max_documents]
@@ -60,7 +68,8 @@ def evaluate_bpb(model, tokenizer, path, batch_size=2, max_documents=None):
         if size != document["utf8_bytes"]:
             raise ValueError("BPB UTF-8 byte count mismatch")
         total_bytes += size
-        for x, y in document_chunks(tokenizer, document["text"], model.config.max_position_embeddings):
+        for x, y in document_chunks(tokenizer, document["text"],
+                                    model.config.max_position_embeddings, prefix):
             chunks.append((x, y))
             total_tokens += len(y)
     if not total_bytes or not total_tokens:
@@ -94,5 +103,8 @@ def evaluate_bpb(model, tokenizer, path, batch_size=2, max_documents=None):
             "utf8_bytes": total_bytes, "scored_tokens": total_tokens,
             "documents": len(documents), "total_documents": total_documents,
             "complete": len(documents) == total_documents,
-            "protocol": {**BPB_PROTOCOL, "target_stride": model.config.max_position_embeddings},
+            "protocol": {**BPB_PROTOCOL, "prefix": prefix,
+                          "prefix_per_document": prefix != "none",
+                          "name": f"document_{prefix}_no_eos_nonoverlap_v2",
+                          "target_stride": model.config.max_position_embeddings},
             "precision": "fp32_tf32_disabled"}

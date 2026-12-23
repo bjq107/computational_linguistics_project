@@ -1,5 +1,5 @@
 run_kind: formal
-output_dir: outputs/wide-ffn-compiled
+output_dir: outputs/wide-ffn
 seed: 42
 model:
   vocab_size: 24000
@@ -42,6 +42,7 @@ training:
 validation:
   enabled: true
   protocol_confirmed: true
+  prefix: bos
   every_steps: 2000
   batch_size: 2
   max_documents: null

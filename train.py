@@ -21,6 +21,8 @@ def main():
     parser.add_argument("--compile-mode", choices=("none", "default"),
                         help="Optional training-loss compilation; first step includes compile time")
     parser.add_argument("--validation-max-documents", type=int)
+    parser.add_argument("--validation-prefix", choices=("bos", "eos", "none"),
+                        help="Document prefix for BPB validation")
     parser.add_argument("--no-validation", action="store_true", help="For compute benchmarking only")
     args = parser.parse_args()
     if "," in args.gpu:
@@ -42,6 +44,8 @@ def main():
             config["training"][arg] = value
     if args.validation_max_documents is not None:
         config["validation"]["max_documents"] = args.validation_max_documents
+    if args.validation_prefix is not None:
+        config["validation"]["prefix"] = args.validation_prefix
     if args.no_validation:
         if config["run_kind"] != "benchmark":
             parser.error("--no-validation is only supported for benchmarks")

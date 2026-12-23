@@ -29,10 +29,10 @@ def read_run(name, metrics_path, summary_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--baseline-metrics", default="outputs/baseline-compiled/metrics.jsonl")
-    parser.add_argument("--baseline-summary", default="outputs/baseline-compiled/summary.json")
-    parser.add_argument("--wide-metrics", default="outputs/wide-ffn-compiled/metrics.jsonl")
-    parser.add_argument("--wide-summary", default="outputs/wide-ffn-compiled/summary.json")
+    parser.add_argument("--baseline-metrics", default="outputs/baseline/metrics.jsonl")
+    parser.add_argument("--baseline-summary", default="outputs/baseline/summary.json")
+    parser.add_argument("--wide-metrics", default="outputs/wide-ffn/metrics.jsonl")
+    parser.add_argument("--wide-summary", default="outputs/wide-ffn/summary.json")
     parser.add_argument("--output", default="reports/training-comparison")
     args = parser.parse_args()
 

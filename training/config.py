@@ -34,6 +34,8 @@ def validate_config(c):
             raise ValueError("Use --run-kind benchmark for abbreviated training")
         if c["validation"]["max_documents"] is not None:
             raise ValueError("Formal validation must use all dev documents")
+    if c["validation"].get("prefix", "bos") not in ("bos", "eos", "none"):
+        raise ValueError("validation.prefix must be one of: bos, eos, none")
     if c["model"]["max_position_embeddings"] != 1024:
         raise ValueError("Course sequence length must be 1024")
     if c["checkpoint"]["keep"] < 1:

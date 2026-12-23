@@ -152,7 +152,8 @@ def run(config, resume=None, device_name="cuda"):
         for source in ("fineweb2", "wikipedia"):
             path = Path(config["data"]["dev_root"]) / f"eval/bpb/{source}_dev.json"
             latest_validation[source] = evaluate_bpb(model, tokenizer, path,
-                                                     v["batch_size"], v["max_documents"])
+                                                     v["batch_size"], v["max_documents"],
+                                                     v.get("prefix", "bos"))
         append_log(log, {"event": "validation", "global_step": step,
                          "consumed_tokens": consumed, "results": latest_validation})
 

@@ -1,4 +1,4 @@
-"""Plot actual training JSONL records; never synthesize missing measurements."""
+"""Plot training loss and valid BPB from JSONL logs."""
 import argparse
 import json
 from pathlib import Path

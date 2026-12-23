@@ -1,4 +1,0 @@
-/data/users/baijiaqi/miniconda3/envs/conceptdetection/lib/python3.12/site-packages/requests/__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).
-  warnings.warn(
-..                                                                       [100%]
-2 passed, 5 deselected in 0.88s

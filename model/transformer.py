@@ -1,8 +1,6 @@
-"""Course MHA/GELU LM. Adapted from HF Transformers Qwen3 v4.57.3.
-
+"""Adapted from HF Transformers Qwen3 v4.57.3.
 RMSNorm, rotate_half, QK normalization, RoPE and pre-norm residual layout
 follow modeling_qwen3.py (Apache-2.0, Qwen/Alibaba/Hugging Face, 2025).
-See THIRD_PARTY_NOTICES.md for attribution and the actual architectural changes.
 """
 from dataclasses import asdict, dataclass
 import json

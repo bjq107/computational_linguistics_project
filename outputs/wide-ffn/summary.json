@@ -1,0 +1,578 @@
+{
+  "event": "end",
+  "run_kind": "formal",
+  "first_started": "2026-12-21T13:49:30.308878+08:00",
+  "session_started": "2026-12-21T13:49:30.588385+08:00",
+  "ended": "2026-12-21T22:13:59.038648+08:00",
+  "global_step": 76294,
+  "consumed_tokens": 5000000000,
+  "complete_token_budget": true,
+  "active_seconds": 30268.450302524026,
+  "session_wall_seconds": 30310.04076893814,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_count": 1,
+  "peak_gpu_reserved_bytes": 14015266816,
+  "gpu_hours": 8.407902987883556,
+  "peak_gpu_memory_bytes": 12688779264,
+  "parameter_counts": {
+    "token_embedding": 15360000,
+    "attention": 19660800,
+    "ffn": 49152000,
+    "normalization": 17536,
+    "lm_head": 15360000,
+    "total": 99550336
+  },
+  "micro_batch_size": 16,
+  "gradient_accumulation_steps": 4,
+  "global_batch_size": 64,
+  "precision": "bf16",
+  "validation": {
+    "fineweb2": {
+      "bpb": 1.5338409325058837,
+      "nll": 220278.6867341984,
+      "utf8_bytes": 207189,
+      "scored_tokens": 49948,
+      "documents": 64,
+      "total_documents": 64,
+      "complete": true,
+      "protocol": {
+        "name": "document_bos_no_eos_nonoverlap_v1",
+        "bos_per_document": true,
+        "score_eos": false,
+        "target_stride": 1024,
+        "context_across_chunks": false,
+        "chunk_input": "previous token for every target; BOS only at document start",
+        "denominator": "original text.encode('utf-8') length, before tokenizer normalization",
+        "position_ids": "reset to 0 at each chunk"
+      },
+      "precision": "fp32_tf32_disabled"
+    },
+    "wikipedia": {
+      "bpb": 1.4273557722186438,
+      "nll": 287889.1608385752,
+      "utf8_bytes": 290983,
+      "scored_tokens": 74546,
+      "documents": 64,
+      "total_documents": 64,
+      "complete": true,
+      "protocol": {
+        "name": "document_bos_no_eos_nonoverlap_v1",
+        "bos_per_document": true,
+        "score_eos": false,
+        "target_stride": 1024,
+        "context_across_chunks": false,
+        "chunk_input": "previous token for every target; BOS only at document start",
+        "denominator": "original text.encode('utf-8') length, before tokenizer normalization",
+        "position_ids": "reset to 0 at each chunk"
+      },
+      "precision": "fp32_tf32_disabled"
+    }
+  },
+  "compile_mode": "default",
+  "stable_measurement_steps": 100,
+  "stable_tokens_per_second": 172241.40112532294,
+  "estimated_5b_training_hours": 8.06361815344461,
+  "estimate_excludes": "initialization, warmup, validation, checkpoints, interruptions",
+  "measurements": [
+    {
+      "global_step": 21,
+      "tokens": 65536,
+      "seconds": 0.3784853033721447
+    },
+    {
+      "global_step": 22,
+      "tokens": 65536,
+      "seconds": 0.3784717032685876
+    },
+    {
+      "global_step": 23,
+      "tokens": 65536,
+      "seconds": 0.37862144596874714
+    },
+    {
+      "global_step": 24,
+      "tokens": 65536,
+      "seconds": 0.3786173961125314
+    },
+    {
+      "global_step": 25,
+      "tokens": 65536,
+      "seconds": 0.37911450024694204
+    },
+    {
+      "global_step": 26,
+      "tokens": 65536,
+      "seconds": 0.37966762483119965
+    },
+    {
+      "global_step": 27,
+      "tokens": 65536,
+      "seconds": 0.3788017500191927
+    },
+    {
+      "global_step": 28,
+      "tokens": 65536,
+      "seconds": 0.37968031223863363
+    },
+    {
+      "global_step": 29,
+      "tokens": 65536,
+      "seconds": 0.37972732400521636
+    },
+    {
+      "global_step": 30,
+      "tokens": 65536,
+      "seconds": 0.3797714440152049
+    },
+    {
+      "global_step": 31,
+      "tokens": 65536,
+      "seconds": 0.3799390411004424
+    },
+    {
+      "global_step": 32,
+      "tokens": 65536,
+      "seconds": 0.3805786990560591
+    },
+    {
+      "global_step": 33,
+      "tokens": 65536,
+      "seconds": 0.3802880491130054
+    },
+    {
+      "global_step": 34,
+      "tokens": 65536,
+      "seconds": 0.3811151310801506
+    },
+    {
+      "global_step": 35,
+      "tokens": 65536,
+      "seconds": 0.3819561330601573
+    },
+    {
+      "global_step": 36,
+      "tokens": 65536,
+      "seconds": 0.3793371422216296
+    },
+    {
+      "global_step": 37,
+      "tokens": 65536,
+      "seconds": 0.37971414206549525
+    },
+    {
+      "global_step": 38,
+      "tokens": 65536,
+      "seconds": 0.3796562263742089
+    },
+    {
+      "global_step": 39,
+      "tokens": 65536,
+      "seconds": 0.3790579470805824
+    },
+    {
+      "global_step": 40,
+      "tokens": 65536,
+      "seconds": 0.37801409093663096
+    },
+    {
+      "global_step": 41,
+      "tokens": 65536,
+      "seconds": 0.37872325303032994
+    },
+    {
+      "global_step": 42,
+      "tokens": 65536,
+      "seconds": 0.3789108553901315
+    },
+    {
+      "global_step": 43,
+      "tokens": 65536,
+      "seconds": 0.38308133091777563
+    },
+    {
+      "global_step": 44,
+      "tokens": 65536,
+      "seconds": 0.3816471961326897
+    },
+    {
+      "global_step": 45,
+      "tokens": 65536,
+      "seconds": 0.3786834799684584
+    },
+    {
+      "global_step": 46,
+      "tokens": 65536,
+      "seconds": 0.3760712710209191
+    },
+    {
+      "global_step": 47,
+      "tokens": 65536,
+      "seconds": 0.3781557781621814
+    },
+    {
+      "global_step": 48,
+      "tokens": 65536,
+      "seconds": 0.3778482200577855
+    },
+    {
+      "global_step": 49,
+      "tokens": 65536,
+      "seconds": 0.3792994040995836
+    },
+    {
+      "global_step": 50,
+      "tokens": 65536,
+      "seconds": 0.37874337704852223
+    },
+    {
+      "global_step": 51,
+      "tokens": 65536,
+      "seconds": 0.3784138238988817
+    },
+    {
+      "global_step": 52,
+      "tokens": 65536,
+      "seconds": 0.37758172396570444
+    },
+    {
+      "global_step": 53,
+      "tokens": 65536,
+      "seconds": 0.37743825698271394
+    },
+    {
+      "global_step": 54,
+      "tokens": 65536,
+      "seconds": 0.38356504403054714
+    },
+    {
+      "global_step": 55,
+      "tokens": 65536,
+      "seconds": 0.3770533250644803
+    },
+    {
+      "global_step": 56,
+      "tokens": 65536,
+      "seconds": 0.3784028268419206
+    },
+    {
+      "global_step": 57,
+      "tokens": 65536,
+      "seconds": 0.3782369690015912
+    },
+    {
+      "global_step": 58,
+      "tokens": 65536,
+      "seconds": 0.3775457199662924
+    },
+    {
+      "global_step": 59,
+      "tokens": 65536,
+      "seconds": 0.37755273608490825
+    },
+    {
+      "global_step": 60,
+      "tokens": 65536,
+      "seconds": 0.3772975648753345
+    },
+    {
+      "global_step": 61,
+      "tokens": 65536,
+      "seconds": 0.37907726410776377
+    },
+    {
+      "global_step": 62,
+      "tokens": 65536,
+      "seconds": 0.3793205637484789
+    },
+    {
+      "global_step": 63,
+      "tokens": 65536,
+      "seconds": 0.3790035881102085
+    },
+    {
+      "global_step": 64,
+      "tokens": 65536,
+      "seconds": 0.3796371668577194
+    },
+    {
+      "global_step": 65,
+      "tokens": 65536,
+      "seconds": 0.3794366898946464
+    },
+    {
+      "global_step": 66,
+      "tokens": 65536,
+      "seconds": 0.38150454917922616
+    },
+    {
+      "global_step": 67,
+      "tokens": 65536,
+      "seconds": 0.38022134313359857
+    },
+    {
+      "global_step": 68,
+      "tokens": 65536,
+      "seconds": 0.379508210811764
+    },
+    {
+      "global_step": 69,
+      "tokens": 65536,
+      "seconds": 0.3800681959837675
+    },
+    {
+      "global_step": 70,
+      "tokens": 65536,
+      "seconds": 0.37944904481992126
+    },
+    {
+      "global_step": 71,
+      "tokens": 65536,
+      "seconds": 0.37923294585198164
+    },
+    {
+      "global_step": 72,
+      "tokens": 65536,
+      "seconds": 0.3794521442614496
+    },
+    {
+      "global_step": 73,
+      "tokens": 65536,
+      "seconds": 0.37975564785301685
+    },
+    {
+      "global_step": 74,
+      "tokens": 65536,
+      "seconds": 0.37896558782085776
+    },
+    {
+      "global_step": 75,
+      "tokens": 65536,
+      "seconds": 0.37932052137330174
+    },
+    {
+      "global_step": 76,
+      "tokens": 65536,
+      "seconds": 0.37882395600900054
+    },
+    {
+      "global_step": 77,
+      "tokens": 65536,
+      "seconds": 0.3796291989274323
+    },
+    {
+      "global_step": 78,
+      "tokens": 65536,
+      "seconds": 0.3792001879774034
+    },
+    {
+      "global_step": 79,
+      "tokens": 65536,
+      "seconds": 0.3789295107126236
+    },
+    {
+      "global_step": 80,
+      "tokens": 65536,
+      "seconds": 0.3797729187645018
+    },
+    {
+      "global_step": 81,
+      "tokens": 65536,
+      "seconds": 0.3784740320406854
+    },
+    {
+      "global_step": 82,
+      "tokens": 65536,
+      "seconds": 0.3799621360376477
+    },
+    {
+      "global_step": 83,
+      "tokens": 65536,
+      "seconds": 0.3784260000102222
+    },
+    {
+      "global_step": 84,
+      "tokens": 65536,
+      "seconds": 0.3794219568371773
+    },
+    {
+      "global_step": 85,
+      "tokens": 65536,
+      "seconds": 0.3788873958401382
+    },
+    {
+      "global_step": 86,
+      "tokens": 65536,
+      "seconds": 0.3790631857700646
+    },
+    {
+      "global_step": 87,
+      "tokens": 65536,
+      "seconds": 0.3794083637185395
+    },
+    {
+      "global_step": 88,
+      "tokens": 65536,
+      "seconds": 0.3805399960838258
+    },
+    {
+      "global_step": 89,
+      "tokens": 65536,
+      "seconds": 0.38095071678981185
+    },
+    {
+      "global_step": 90,
+      "tokens": 65536,
+      "seconds": 0.38093556091189384
+    },
+    {
+      "global_step": 91,
+      "tokens": 65536,
+      "seconds": 0.38066376000642776
+    },
+    {
+      "global_step": 92,
+      "tokens": 65536,
+      "seconds": 0.3811878580600023
+    },
+    {
+      "global_step": 93,
+      "tokens": 65536,
+      "seconds": 0.3797190892510116
+    },
+    {
+      "global_step": 94,
+      "tokens": 65536,
+      "seconds": 0.3810937162488699
+    },
+    {
+      "global_step": 95,
+      "tokens": 65536,
+      "seconds": 0.38162622321397066
+    },
+    {
+      "global_step": 96,
+      "tokens": 65536,
+      "seconds": 0.38151365518569946
+    },
+    {
+      "global_step": 97,
+      "tokens": 65536,
+      "seconds": 0.3816237058490515
+    },
+    {
+      "global_step": 98,
+      "tokens": 65536,
+      "seconds": 0.38141201296821237
+    },
+    {
+      "global_step": 99,
+      "tokens": 65536,
+      "seconds": 0.3813664526678622
+    },
+    {
+      "global_step": 100,
+      "tokens": 65536,
+      "seconds": 0.38164895167574286
+    },
+    {
+      "global_step": 101,
+      "tokens": 65536,
+      "seconds": 0.3814505310729146
+    },
+    {
+      "global_step": 102,
+      "tokens": 65536,
+      "seconds": 0.3816841929219663
+    },
+    {
+      "global_step": 103,
+      "tokens": 65536,
+      "seconds": 0.3813788709230721
+    },
+    {
+      "global_step": 104,
+      "tokens": 65536,
+      "seconds": 0.3814990702085197
+    },
+    {
+      "global_step": 105,
+      "tokens": 65536,
+      "seconds": 0.38132144091650844
+    },
+    {
+      "global_step": 106,
+      "tokens": 65536,
+      "seconds": 0.3816220900043845
+    },
+    {
+      "global_step": 107,
+      "tokens": 65536,
+      "seconds": 0.3821203373372555
+    },
+    {
+      "global_step": 108,
+      "tokens": 65536,
+      "seconds": 0.38111536344513297
+    },
+    {
+      "global_step": 109,
+      "tokens": 65536,
+      "seconds": 0.3821724341250956
+    },
+    {
+      "global_step": 110,
+      "tokens": 65536,
+      "seconds": 0.3825337761081755
+    },
+    {
+      "global_step": 111,
+      "tokens": 65536,
+      "seconds": 0.38180934404954314
+    },
+    {
+      "global_step": 112,
+      "tokens": 65536,
+      "seconds": 0.38140515005216
+    },
+    {
+      "global_step": 113,
+      "tokens": 65536,
+      "seconds": 0.38987642293795943
+    },
+    {
+      "global_step": 114,
+      "tokens": 65536,
+      "seconds": 0.3828713451512158
+    },
+    {
+      "global_step": 115,
+      "tokens": 65536,
+      "seconds": 0.38343582302331924
+    },
+    {
+      "global_step": 116,
+      "tokens": 65536,
+      "seconds": 0.3815645147114992
+    },
+    {
+      "global_step": 117,
+      "tokens": 65536,
+      "seconds": 0.3862282889895141
+    },
+    {
+      "global_step": 118,
+      "tokens": 65536,
+      "seconds": 0.41852458799257874
+    },
+    {
+      "global_step": 119,
+      "tokens": 65536,
+      "seconds": 0.38250614795833826
+    },
+    {
+      "global_step": 120,
+      "tokens": 65536,
+      "seconds": 0.3807028098963201
+    }
+  ]
+}

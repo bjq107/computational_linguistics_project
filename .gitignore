@@ -1,15 +1,21 @@
 # Datasets and generated model/training artifacts
-data/
-outputs/
+/data/
 .venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .cache/
 *.pt
+!/outputs/baseline/final/model.pt
+!/outputs/wide-ffn/final/model.pt
 *.pth
 *.safetensors
 *.bin
 *.npy
 *.tar.gz
 *.tmp
+/reports/
+/tests/
+/scripts/*
+!scripts/train_baseline.sh
+!scripts/train_wide_ffn.sh
