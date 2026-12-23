@@ -16,6 +16,3 @@ __pycache__/
 *.tmp
 /reports/
 /tests/
-/scripts/*
-!scripts/train_baseline.sh
-!scripts/train_wide_ffn.sh
