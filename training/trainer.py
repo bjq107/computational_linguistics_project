@@ -2,6 +2,7 @@
 from contextlib import nullcontext
 from datetime import datetime
 import importlib.metadata
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -53,6 +54,14 @@ def append_log(path, event):
         f.write(line + "\n")
 
 
+def _sha256(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def make_training_loss(model, compile_mode="none"):
     """Compile only training loss; keep the original model for state I/O and FP32 eval.
 
@@ -102,7 +111,39 @@ def run(config, resume=None, device_name="cuda"):
     log = output / "metrics.jsonl"
     config_path = output / ("config.json" if resume is None else "resume-config.json")
     config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n")
+    rng_before_model = rng_state()
     model = CausalLM(ModelConfig(**config["model"])).to(device)
+    if resume is None:
+        tokenizer_path = Path(config["data"]["tokenizer_model"])
+        init_state = {
+            "model": {k: v.detach().cpu() for k, v in model.state_dict().items()},
+            "rng_before_model": rng_before_model,
+            "rng_after_model": rng_state(),
+            "config": config,
+            "created_at": now(),
+            "device": str(device),
+        }
+        torch.save(init_state, output / "initialization.pt")
+        metadata = {
+            "created_at": init_state["created_at"],
+            "command": config.get("command"),
+            "seed": config["seed"],
+            "config_path": config.get("config_path"),
+            "model": config["model"],
+            "data_root": config["data"]["root"],
+            "tokenizer_model": str(tokenizer_path),
+            "tokenizer_sha256": _sha256(tokenizer_path),
+            "torch_version": torch.__version__,
+            "numpy_version": importlib.metadata.version("numpy"),
+            "python_version": sys.version,
+            "device": str(device),
+            "gpu": torch.cuda.get_device_name() if device.type == "cuda" else None,
+            "parameter_counts": model.parameter_counts(),
+            "state_file": "initialization.pt",
+        }
+        (output / "initialization.json").write_text(
+            json.dumps(metadata, ensure_ascii=False, indent=2) + "\n"
+        )
     optimizer = make_optimizer(model, t, device)
     scheduler = TokenCosineScheduler(optimizer, t["schedule_tokens"], t["peak_lr"], t["min_lr"], t["warmup_fraction"])
     step, consumed, previous_seconds = 0, 0, 0.0

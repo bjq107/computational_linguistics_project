@@ -23,6 +23,14 @@ def read_run(name, metrics_path, summary_path):
     validation = [e for e in events if e.get("event") == "validation"]
     if not train or not validation:
         raise ValueError(f"Missing training or validation records for {name}")
+    protocols = {r["results"][source]["protocol"]["name"]
+                 for r in validation for source in r.get("results", {})}
+    prefixes = {r["results"][source]["protocol"].get("prefix")
+                for r in validation for source in r.get("results", {})}
+    if protocols != {"document_eos_no_eos_nonoverlap_v2"} or prefixes != {"eos"}:
+        raise ValueError(f"{name} does not contain the required EOS BPB protocol")
+    if summary.get("consumed_tokens") != 5_000_000_000:
+        raise ValueError(f"{name} is not a complete 5B-token run")
     return {"name": name, "events": events, "summary": summary, "train": train,
             "validation": validation, "start_time": start_time}
 
@@ -79,7 +87,8 @@ def main():
         ax.set(xlabel="Consumed training tokens", ylabel=label)
         ax.legend()
         fig.tight_layout()
-        fig.savefig(output / filename, dpi=160)
+        fig.savefig(output / filename, dpi=200)
+        fig.savefig(output / filename.replace(".png", ".pdf"))
         plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(7, 4))
@@ -93,7 +102,8 @@ def main():
     ax.set(xlabel="Elapsed training card time (hours)", ylabel="Dev bits per byte")
     ax.legend()
     fig.tight_layout()
-    fig.savefig(output / "valid-bpb-card-hours.png", dpi=160)
+    fig.savefig(output / "valid-bpb-card-hours.png", dpi=200)
+    fig.savefig(output / "valid-bpb-card-hours.pdf")
     plt.close(fig)
 
     baseline, wide = runs
