@@ -5,7 +5,7 @@
 ## 目录
 
 - `configs/`：基准模型和变体的训练配置。
-- `data/`：课程提供的数据(https://cloud.tsinghua.edu.cn/d/4280959a8104458babd0/)，未包含在 Git 仓库中。
+- `data/`：课程提供的数据([清华云盘](https://cloud.tsinghua.edu.cn/d/4280959a8104458babd0/))，未包含在 Git 仓库中。
 - `model/`：Transformer 模型定义、权重保存与加载、推理接口。
 - `training/`：数据加载、训练循环、学习率调度、断点恢复与 BPB 评测。
 - `scripts/`：训练启动、环境检查、结果绘图等辅助脚本。

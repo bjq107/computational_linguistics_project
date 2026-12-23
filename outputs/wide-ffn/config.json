@@ -1,6 +1,6 @@
 {
   "run_kind": "formal",
-  "output_dir": "outputs/wide-ffn-compiled",
+  "output_dir": "outputs/wide-ffn",
   "seed": 42,
   "model": {
     "vocab_size": 24000,
