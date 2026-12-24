@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-12-24T13:01:51.643608+08:00",
+  "command": "train.py --config configs/baseline.yaml --gpu 0 --compile-mode default --micro-batch-size 16 --precision bf16 --validation-prefix eos --output-dir outputs/baseline-20261224",
+  "seed": 42,
+  "config_path": "/root/computational_linguistics_project/configs/baseline.yaml",
+  "model": {
+    "vocab_size": 24000,
+    "hidden_size": 640,
+    "intermediate_size": 2688,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 10,
+    "head_dim": 64,
+    "max_position_embeddings": 1024,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 1000000.0,
+    "initializer_range": 0.02,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "pad_token_id": 3
+  },
+  "data_root": "data/zh-baseline-5b-data",
+  "tokenizer_model": "data/zh-baseline-5b-data/tokenizer/tokenizer.model",
+  "tokenizer_sha256": "caa6d1a4674e5422560245ded6f33f178179fb4b47e2779529e29708969cb57c",
+  "torch_version": "2.6.0+cu124",
+  "numpy_version": "2.5.5",
+  "python_version": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "parameter_counts": {
+    "token_embedding": 15360000,
+    "attention": 19660800,
+    "ffn": 41287680,
+    "normalization": 17536,
+    "lm_head": 15360000,
+    "total": 91686016
+  },
+  "state_file": "initialization.pt"
+}

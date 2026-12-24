@@ -8,6 +8,8 @@ __pycache__/
 *.pt
 !/outputs/baseline/final/model.pt
 !/outputs/wide-ffn/final/model.pt
+!/outputs/baseline-20261224/final/model.pt
+!/outputs/wide-ffn-20261223/final/model.pt
 *.pth
 *.safetensors
 *.bin

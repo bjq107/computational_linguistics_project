@@ -1,0 +1,31 @@
+{
+  "algorithm": "SentencePiece unigram",
+  "vocab_size": 24000,
+  "character_coverage": 0.9995,
+  "byte_fallback": true,
+  "special_ids": {
+    "unk": 0,
+    "bos": 1,
+    "eos": 2,
+    "pad": 3
+  },
+  "num_threads": 16,
+  "shuffle_input_sentence": false,
+  "max_sentence_length": 16384,
+  "normalizer": {
+    "name": "nmt_nfkc",
+    "add_dummy_prefix": true,
+    "remove_extra_whitespaces": true,
+    "escape_whitespaces": true
+  },
+  "training_text": "train.txt",
+  "encoding": "UTF-8",
+  "record": "one text fragment per LF line",
+  "text_bytes_including_newlines": 33574607,
+  "source_text_bytes_excluding_newlines": {
+    "fineweb2": 30008742,
+    "wikipedia": 3339986
+  },
+  "sample": "filtered train split only; chunks of at most 2048 characters",
+  "frozen": "This tokenizer was trained once and reused for both 1B and 5B data."
+}
