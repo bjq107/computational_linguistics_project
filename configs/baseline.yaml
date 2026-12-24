@@ -23,7 +23,7 @@ training:
   train_tokens: 5000000000
   schedule_tokens: 5000000000
   global_batch_size: 64
-  micro_batch_size: 8
+  micro_batch_size: 16
   max_steps: null
   precision: auto
   compile_mode: none  # Optional: --compile-mode default enables tested loss compilation.
@@ -42,7 +42,7 @@ training:
 validation:
   enabled: true
   protocol_confirmed: true
-  prefix: bos
+  prefix: eos
   every_steps: 2000
   batch_size: 2
   max_documents: null

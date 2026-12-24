@@ -1,0 +1,78 @@
+{
+  "event": "end",
+  "run_kind": "formal",
+  "first_started": "2026-12-24T13:01:53.689862+08:00",
+  "session_started": "2026-12-24T13:01:53.700835+08:00",
+  "ended": "2026-12-24T21:11:13.109577+08:00",
+  "global_step": 76294,
+  "consumed_tokens": 5000000000,
+  "complete_token_budget": true,
+  "active_seconds": 29359.40876559913,
+  "session_wall_seconds": 29371.181681782007,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_count": 1,
+  "peak_gpu_reserved_bytes": 13606322176,
+  "gpu_hours": 8.155391396762182,
+  "peak_gpu_memory_bytes": 12250789888,
+  "parameter_counts": {
+    "token_embedding": 15360000,
+    "attention": 19660800,
+    "ffn": 41287680,
+    "normalization": 17536,
+    "lm_head": 15360000,
+    "total": 91686016
+  },
+  "micro_batch_size": 16,
+  "gradient_accumulation_steps": 4,
+  "global_batch_size": 64,
+  "precision": "bf16",
+  "validation": {
+    "fineweb2": {
+      "bpb": 1.319386740764228,
+      "nll": 189480.39030047436,
+      "utf8_bytes": 207189,
+      "scored_tokens": 49948,
+      "documents": 64,
+      "total_documents": 64,
+      "complete": true,
+      "protocol": {
+        "name": "document_eos_no_eos_nonoverlap_v2",
+        "prefix": "eos",
+        "prefix_per_document": true,
+        "score_eos": false,
+        "target_stride": 1024,
+        "context_across_chunks": false,
+        "chunk_input": "previous token for every target; BOS only at document start",
+        "denominator": "original text.encode('utf-8') length, before tokenizer normalization",
+        "position_ids": "reset to 0 at each chunk"
+      },
+      "precision": "fp32_tf32_disabled"
+    },
+    "wikipedia": {
+      "bpb": 1.2506474176215931,
+      "nll": 252248.1378306705,
+      "utf8_bytes": 290983,
+      "scored_tokens": 74546,
+      "documents": 64,
+      "total_documents": 64,
+      "complete": true,
+      "protocol": {
+        "name": "document_eos_no_eos_nonoverlap_v2",
+        "prefix": "eos",
+        "prefix_per_document": true,
+        "score_eos": false,
+        "target_stride": 1024,
+        "context_across_chunks": false,
+        "chunk_input": "previous token for every target; BOS only at document start",
+        "denominator": "original text.encode('utf-8') length, before tokenizer normalization",
+        "position_ids": "reset to 0 at each chunk"
+      },
+      "precision": "fp32_tf32_disabled"
+    }
+  },
+  "compile_mode": "default",
+  "stable_measurement_steps": 100,
+  "stable_tokens_per_second": 174107.49354898997,
+  "estimated_5b_training_hours": 7.977191909307951,
+  "estimate_excludes": "initialization, warmup, validation, checkpoints, interruptions"
+}
